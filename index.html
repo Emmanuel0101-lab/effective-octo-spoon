@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>MaybeAI — AI that helps you decide</title>
+    <meta name="description" content="MaybeAI builds human-centered AI tools to turn uncertainty into confident decisions." />
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="logo" href="index.html" aria-label="MaybeAI home">
+          <img src="assets/logo.svg" alt="MaybeAI logo" />
+        </a>
+        <nav class="nav" id="nav" aria-label="Primary navigation">
+          <a href="index.html" class="home">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html" class="button">Contact</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero reveal" aria-labelledby="hero-heading">
+        <div class="container">
+          <h1 id="hero-heading">MaybeAI</h1>
+          <p class="lead">AI that helps teams turn uncertainty into confident decisions — fast, private, and human-centered.</p>
+          <div class="hero-ctas">
+            <a class="cta" href="contact.html">Talk to us</a>
+            <a class="secondary" href="services.html">View services</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="features container">
+        <article class="reveal">
+          <h2>Human-centered models</h2>
+          <p>We fine-tune models and build UIs that keep humans in the loop, so AI augments — not replaces — domain expertise.</p>
+        </article>
+        <article class="reveal">
+          <h2>Privacy-first</h2>
+          <p>On-prem and edge deployment options, strict data handling, and clear contracts for sensitive workflows.</p>
+        </article>
+        <article class="reveal">
+          <h2>Decision tooling</h2>
+          <p>From scoring to recommendations, we deliver tools that explain, justify, and track decisions for audits and teams.</p>
+        </article>
+      </section>
+
+      <section class="companies reveal">
+        <div class="container">
+          <h3>Companies we work with</h3>
+          <p class="muted">Trusted partners and collaborators — selected clients and research partners.</p>
+          <ul class="companies-list" aria-label="Companies that work with MaybeAI">
+            <li class="company">Google</li>
+            <li class="company">Anthropic</li>
+            <li class="company">OpenAI</li>
+            <li class="company">Forbes</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="leadership reveal" aria-labelledby="leadership-heading">
+        <div class="container">
+          <h3 id="leadership-heading">Leadership</h3>
+          <p class="muted">A small team of researchers, engineers, and product leaders focused on responsible AI.</p>
+
+          <div class="team-grid" role="list">
+            <article class="leader-card" role="listitem">
+              <img src="assets/avatar-alex.svg" alt="Alex Rivera — CEO" class="avatar" />
+              <h4>Alex Rivera</h4>
+              <p class="title">Chief Executive Officer</p>
+              <p class="bio">Former product lead who builds teams that ship robust ML products at scale.</p>
+            </article>
+
+            <article class="leader-card" role="listitem">
+              <img src="assets/avatar-samira.svg" alt="Samira Khan — CTO" class="avatar" />
+              <h4>Samira Khan</h4>
+              <p class="title">Chief Technology Officer</p>
+              <p class="bio">Leads engineering and model ops—specializes in safe deployment and MLOps.</p>
+            </article>
+
+            <article class="leader-card" role="listitem">
+              <img src="assets/avatar-ira.svg" alt="Dr. Ira Patel — Head of Research" class="avatar" />
+              <h4>Dr. Ira Patel</h4>
+              <p class="title">Head of Research</p>
+              <p class="bio">Researcher focused on interpretability, calibration, and human-in-the-loop systems.</p>
+            </article>
+
+            <article class="leader-card" role="listitem">
+              <img src="assets/avatar-maya.svg" alt="Maya Lin — Head of Design" class="avatar" />
+              <h4>Maya Lin</h4>
+              <p class="title">Head of Design</p>
+              <p class="bio">Designs simple, humane interfaces for complex decision workflows.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="dashboard reveal" aria-labelledby="dashboard-heading">
+        <div class="container">
+          <h3 id="dashboard-heading">AI Dashboard</h3>
+          <p class="muted">Live metric: model confidence (simulated). This dashboard shows a rolling KPI and sparkline.</p>
+
+          <div class="dashboard-grid">
+            <div class="kpi-card">
+              <div class="kpi-value" id="kpiValue">--%</div>
+              <div class="kpi-label">Model confidence (last 5m)</div>
+              <div class="kpi-controls">
+                <button id="pauseBtn" class="secondary">Pause</button>
+                <button id="resetBtn" class="secondary">Reset</button>
+              </div>
+            </div>
+
+            <div class="sparkline-card">
+              <canvas id="sparkline" width="600" height="120" aria-label="Model confidence sparkline"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="impact reveal" aria-labelledby="impact-heading">
+        <div class="container">
+          <h3 id="impact-heading">Our impact</h3>
+          <p class="muted">A snapshot of the work we've delivered and the people we help.</p>
+
+          <div class="counters-grid">
+            <div class="counter-card">
+              <div class="counter-value" data-target="120000">0</div>
+              <div class="counter-label">Users served</div>
+            </div>
+
+            <div class="counter-card">
+              <div class="counter-value" data-target="4500000">0</div>
+              <div class="counter-label">AI requests processed</div>
+            </div>
+
+            <div class="counter-card">
+              <div class="counter-value" data-target="99.97" data-decimals="2">0</div>
+              <div class="counter-label">Uptime (%)</div>
+            </div>
+
+            <div class="counter-card">
+              <div class="counter-value" data-target="48">0</div>
+              <div class="counter-label">Countries reached</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="values reveal">
+        <div class="container">
+          <h3>Why MaybeAI?</h3>
+          <ul>
+            <li>Practical prototypes in weeks</li>
+            <li>Clear human-in-the-loop integrations</li>
+            <li>Responsible AI and compliance support</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> MaybeAI — Built with clarity.</p>
+        <p class="muted">Address · Privacy · Terms</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
